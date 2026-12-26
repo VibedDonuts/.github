@@ -1,6 +1,6 @@
 # Welcome to VibedDonuts 🍩
 
-This is the separate GitHub organization of **Pascal Ambra "AtomicDonuts" Napoli** ([@AtomicDonuts](https://github.com/AtomicDonuts)), dedicated to my **"vibecoded" projects**: small personal utilities, Linux tweaks, applets, scripts, and weekend experiments built primarily with AI.
+This is the separate GitHub organization of **Pascal "AtomicDonuts" Napoli** ([@AtomicDonuts](https://github.com/AtomicDonuts)), dedicated to my **"vibecoded" projects**: small personal utilities, Linux tweaks, applets, scripts, and weekend experiments built primarily with AI.
 
 I keep these repositories here so they stay clearly separated from my university work, mods, and other manually written code on my main profile. I'm a big fan of free and open-source software, and even though most of these tools are made first and foremost for my own needs, I like the idea that something useful to me might end up helping someone else in the community too.
 
